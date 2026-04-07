@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm  philbert</h1>
-<h3 align="center">A passionate frontend and Backend developer</h3>
+<h1 align="center">Hi 👋, I'm Philbert</h1>
+<h3 align="center">A passionate frontend and backend developer</h3>
 
-![I am Software Engineer](https://hardthingsdoers.vercel.app/Screenshot.png)
+<p align="center">
+  <img src="https://hardthingsdoers.vercel.app/Screenshot.png" width="80%" />
+</p>
 
-<h3 align="center">A passionate software developer and software architects</h3>
-
-
+<h3 align="center">A passionate software developer and software architect</h3>
 <div align="center">
  
  🌱 I’m currently learning **Docker, Rust, AWS**
