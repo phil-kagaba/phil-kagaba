@@ -12,7 +12,7 @@
 
 💬 Ask me about **Node.js, React, laravel or anything [here](https://github.com/phil-kagaba/phil-kagaba/issues)**
 
-⚡ Fun fact **Leaning new this on software and IOT**
+⚡ Fun fact **Leaning new things on software and IoT**
 
  </div>
 
@@ -21,8 +21,8 @@
 <br/>
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=rust,python,html,css,typescript,javascript,c,c#,bootstrap,tailwind,php,dart,git," />
-    <img src="https://skillicons.dev/icons?i=figma,vscode,postman,github,docker,mongodb,postgresql,nodejs,react,express,nextjs,vue,rocket,tauri,flutter" /><br>
+    <img src="https://skillicons.dev/icons?i=rust,python,typescript,javascript,c#,tailwind,php,dart" /><br />
+    <img src="https://skillicons.dev/icons?i=docker,mongodb,postgresql,nodejs,express,nextjs,vue,rocket,tauri,flutter" /><br>
 </div>
 
 # 📊 GitHub Stats
