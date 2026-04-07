@@ -2,7 +2,7 @@
 <h3 align="center">A passionate frontend and backend developer</h3>
 
 <p align="center">
-  <img src="https://hardthingsdoers.vercel.app/Screenshot.png" width="80%" />
+  <img src="https://hardthingsdoers.vercel.app/Screenshot.png" width="80%" height="800" />
 </p>
 
 <h3 align="center">A passionate software developer and software architect</h3>
