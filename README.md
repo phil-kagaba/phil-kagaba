@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Philbert</h1>
 <h3 align="center">A passionate frontend and backend developer</h3>
 
-<p align="center">
-  <img src="https://hardthingsdoers.vercel.app/Screenshot.png" width="80%" height="800" />
-</p>
-
 <h3 align="center">A passionate software developer and software architect</h3>
 <div align="center">
  
@@ -25,9 +21,6 @@
     <img src="https://skillicons.dev/icons?i=docker,mongodb,postgresql,nodejs,express,nextjs,vue,rocket,tauri,flutter" /><br>
 </div>
 
-# 📊 GitHub Stats
-
-<img alt="top langs" align="left" width="47%" src="https://github-readme-stats.vercel.app/api?username=phil-kagaba&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" >
 
 <img alt="my stats" align="right" width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phil-kagaba&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" >
 
